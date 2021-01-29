@@ -87,6 +87,7 @@ styles = {
         bgcolor = 'red',
     }
 }
+```
 
 ### transitionTime (number, default = 0)
 
