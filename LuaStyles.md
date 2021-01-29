@@ -157,7 +157,25 @@ Truncate
 
 If true, text that exceeds the horizontal area of the panel will wrap to the next line. If false, text won't wrap and the textOverflow handling will be used instead.
 
+### bold / underline / italics (bool)
+
+These bool  values apply these attributes to any text.
+
 ## Layout
+
+### width / height (number or string)
+
+The width and height of the panel. As a percent is the percentage of its parent.
+
+Examples:
+
+```
+width = 40, --this panel is 40px wide
+width = "40%", --this panel takes up 40% of its parent's width
+width = "auto", --this panel has its width automatically calculated from any text and its children
+width = "50%+8", --this panel has a width of 50% of its parent's width, plus 8px
+width = "50% height", --this panel's width is 50% of its height
+```
 
 ### halign (string)
 
@@ -177,4 +195,80 @@ If true, when the children exceed the panel's area in the flow direction given, 
 
 ### pad / hpad / vpad (number)
 
-Sets a panel's padding, either horizontal, vertical, or both. 
+Sets a panel's padding, either horizontal, vertical, or both. Padding is the space between the edge of the panel and any content, such as children or text.
+
+### margin /  hmargin / vmargin (number)
+
+Sets a panel's margin, either horizontal, vertical, or both. The margin is the amount of space inserted between a panel and its parent, as well as a panel and its siblings when using a vertical or horizontal flow.
+
+### brightness (number, default=1)
+
+How bright this panel appears. A value of 1 is 100% brightness, and a value of 0 is 0% (will appear black). The value may be over 1, and sufficiently bright panels may shine.
+
+### hueshift (number, default=0)
+
+A value to shift the hue used to display this panel.
+
+### saturation (number, default=1)
+
+A number to multiply the panel's saturation by
+
+### inversion (number, default = 0)
+
+A value to invert the colors of the panel.
+
+### opacity (number, default = 1)
+
+How opaque the panel appears, 0 makes the panel completely transparent.
+
+### imageRect (rectangle, default = {x1 = 0, y1 = 0, x2 = 1, y2 = 1})
+
+This specifies the area of the bgimage to use.
+
+In this example we only display the left half of the bgimage
+
+```
+imageRect = { x1 = 0, x2 = 0.5, y1 = 0, y2 = 1 }
+```
+
+### rotate (number)
+
+Rotate the panel by this number of degrees.
+
+### translate (position, default = {x = 0, y = 0})
+
+Number of pixels to move the panel from the position it would otherwise appear in.
+
+### scale (number, default = 1)
+
+The panel will appear scaled by this amount. UI layout will not be affected.
+
+### uiscale (number, default = 1)
+
+The panel will appear scaled by this amount. UI layout will be affected and surrounding panels may move if this changes.
+
+### pivot (position, default = {x = 0.5, y = 0.5})
+
+The position in the panel that it 'pivots' from. This is the point it will rotate around, and be scaled around. 
+
+### borderWidth (number, or rectangle)
+
+The width of the border. It is usually specified as a simple number, but you can specific it with x1/x2/y1/y2 to specify a different border width for each edge.
+
+Examples:
+
+```
+borderWidth = 2, --a 2px wide border
+borderWidth = {x1 = 0, y1 = 0, x2 = 0, y2 = 2}, --a 2x wide line will appear at the bottom of the panel
+
+### borderColor (color)
+
+The color of the border.
+
+### bgslice (number, or rectangle, default = 0)
+
+This specifies how the bgimage is stretched to fill the panel. By default it is just stretched evenly across the panel, but if you specified a value of 0.1, that would indicate that the left/right/bottom/top of the bgimage is the 'border' and should be constant size regardless of the size of the panel. The inner portion will be stretched to fill the panel.
+
+### cornerRadius (number or rectangle, default = 0)
+
+This indicates if the corners of the panel should be rounded rather than sharp. Normally specified as a number, but can be a rectangle to specify each edge having a different radius.
