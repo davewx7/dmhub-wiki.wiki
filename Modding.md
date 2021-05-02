@@ -57,8 +57,8 @@ NameGenerators.Test = {
 	name = 'Test',
 
 	--This is just data that we chose to include. Our test generator will combine a given name with a clan name to create a random name.
-	givenName = { 'Olaf', 'Elisse', 'Urdu', 'Gash', 'Venla', 'Sula', 'Tarash' },
-	clanName = { 'Ravenheart', 'Oakheart', 'Ironback', 'Mountbatten' },
+	givenName = { 'Olaf', 'Elisse', 'Urdu', 'Silias', 'Nilith', 'Ermu', 'Sula', 'Tarash' },
+	clanName = { 'Ravenheart', 'Oakheart', 'Ironback', 'Mountbatten', 'Edgeback', 'Silvermane' },
 
 	--This is the function which should return a string containing the name.
 	generate = function(self)
