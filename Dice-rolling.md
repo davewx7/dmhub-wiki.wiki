@@ -1,4 +1,4 @@
-##Basic Rolling
+## Basic Rolling
 
 There are plenty of places in DMHub which invite you to enter a dice rolling formula. For instance, in the chat you can type `/roll 1d6` to roll a six-sided die. When specifying the damage of a weapon, you can provide a dice roll formula.
 
@@ -6,17 +6,17 @@ Basic dice rolling follows a format familiar to tabletop role playing games:
 
 `1d6`, `3d6+1`, `1d20`, `1d20+1d4+1` are all valid rolls.
 
-##Abbreviating Rolls
+## Abbreviating Rolls
 
 Generally if you only type part of a word, DMHub will guess what you mean. So if you type
 
 `1d20 adv` DMHub will guess you mean `1d20 advantage`
 
-##Modifying Rolls
+## Modifying Rolls
 
 Some places in DMHub allow you to modify rolls. For instance, a Barbarian's **Rage** ability might add 2 damage to your attack damage. Anywhere you can modify a roll simply assumes you are going to add to the end of the roll.
 
-##Keep & Drop
+## Keep & Drop
 
 Sometimes you want to roll dice and only count some of the dice, the highest or the lowest. These examples work:
 
@@ -31,7 +31,7 @@ You can abbreviate a little further:
 `2d20k1` is the same as `2d20 keep 1`
 `2d20kl1` is the same as `2d20 keep low 1`
 
-##Advantage & Disadvantage
+## Advantage & Disadvantage
 
 Advantage and Disadvantage are designed to be used specifically with d20 games that have advantage and disadvantage to characters when rolling d20's.
 
@@ -76,11 +76,11 @@ Note that the d4 part of the roll is not modified by the advantage.
 
 Having both advantage and disadvantage cancel each other out. Having multiple instances of advantage or disadvantage do not stack.
 
-##Exploding
+## Exploding
 
 You can add the `exploding` modifier to a dice roll to make it so whenever a die lands on its top-most face, an additional die of that type is rolled and added to the result.
 
-##Critical Hits
+## Critical Hits
 
 Normally on an attack roll, DMHub considers a natural 20 on the d20 a critical hit. The keyword `critical` can control how high the roll needs to be to be considered a critical hit.
 
@@ -90,7 +90,7 @@ Normally on an attack roll, DMHub considers a natural 20 on the d20 a critical h
 
 This will roll 1d20+4, but if 18, 19, or 20 are shown on the d20 it will be considered a critical hit.
 
-##Rerolling
+## Rerolling
 
 You can specify `reroll` to re-roll dice that are equal to or lower than the given number. For instance,
 
@@ -108,7 +108,7 @@ Rolls 3d6 and rerolls any dice if 1 or 2 are shown.
 
 Using reroll only rerolls dice once.
 
-##Extra Dice
+## Extra Dice
 
 The extradice keyword adds extra dice to the dice with the most faces in the roll. This is useful for abilities that let you roll an extra die of any type used in a damage roll.
 
@@ -124,7 +124,7 @@ Is equivalent to,
 3d8 + 1d4
 ```
 
-##Categories
+## Categories
 
 A single dice roll can provide multiple results in different categories. An example of this is if you had a magical long sword that did an extra 1d6 fire damage whenever it hit. Rather than having two damage rolls you can use one roll like this:
 
