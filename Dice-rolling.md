@@ -1,0 +1,78 @@
+==Basic Rolling==
+
+There are plenty of places in DMHub which invite you to enter a dice rolling formula. For instance, in the chat you can type `/roll 1d6` to roll a six-sided die. When specifying the damage of a weapon, you can provide a dice roll formula.
+
+Basic dice rolling follows a format familiar to tabletop role playing games:
+
+`1d6`, `3d6+1`, `1d20`, `1d20+1d4+1` are all valid rolls.
+
+==Abbreviating Rolls==
+
+Generally if you only type part of a word, DMHub will guess what you mean. So if you type
+
+`1d20 adv` DMHub will guess you mean `1d20 advantage`
+
+==Modifying Rolls==
+
+Some places in DMHub allow you to modify rolls. For instance, a Barbarian's **Rage** ability might add 2 damage to your attack damage. Anywhere you can modify a roll simply assumes you are going to add to the end of the roll.
+
+==Keep & Drop==
+
+Sometimes you want to roll dice and only count some of the dice, the highest or the lowest. These examples work:
+
+`2d20 keep 1` rolls 2d20 and only counts the highest one
+`4d6 keep 3` rolls 4d6 and only counts the highest 3
+`4d6 drop 1` rolls 4d6 and drops the lowest 1. This is the same as `4d6 keep 3`
+`4d6 keep low 3` rolls 4d6 and only counts the lowest 3
+`4d6 drop low 1` rolls 4d6 and drops the lowest 1, keeping the highest 3. This is the same as `4d6 keep 3`
+
+You can abbreviate a little further:
+
+`2d20k1` is the same as `2d20 keep 1`
+`2d20kl1` is the same as `2d20 keep low 1`
+
+== Advantage & Disadvantage ==
+
+Advantage and Disadvantage are designed to be used specifically with d20 games that have advantage and disadvantage to characters when rolling d20's.
+
+`1d20 advantage` is equivalent to `2d20 keep 1`
+`1d20 disadvantage` is equivalent to `2d20 drop 1`
+
+advantage and disadvantage are specifically designed so you can enter them into a roll modifier to correctly modify a d20 roll for d20 systems.
+
+For instance, suppose you had a character who was going to roll a dexterity saving throw, but they have a Bless applied to them. They also have a feature offering them advantage on dexterity saving throws.
+
+Their basic dice roll would look perhaps like this:
+
+```
+1d20 + 4
+```
+
+The Blessing adds this:
+
+```
+1d4
+```
+
+And their feature offering them advantage adds this:
+
+```
+advantage
+```
+
+DMHub will coalesce the modifiers to give a roll like this:
+
+```
+1d20 + 4 + 1d4 advantage
+```
+
+Advantage applies specifically to d20 rolls, so this will be equivalent to,
+
+```
+2d20k1 + 4 + 1d4
+```
+
+Note that the d4 part of the roll is not modified by the advantage.
+
+Having both advantage and disadvantage cancel each other out. Having multiple instances of advantage or disadvantage do not stack.
+
