@@ -76,11 +76,11 @@ Note that the d4 part of the roll is not modified by the advantage.
 
 Having both advantage and disadvantage cancel each other out. Having multiple instances of advantage or disadvantage do not stack.
 
-==Exploding
+##Exploding
 
 You can add the `exploding` modifier to a dice roll to make it so whenever a die lands on its top-most face, an additional die of that type is rolled and added to the result.
 
-== Critical Hits
+##Critical Hits
 
 Normally on an attack roll, DMHub considers a natural 20 on the d20 a critical hit. The keyword `critical` can control how high the roll needs to be to be considered a critical hit.
 
@@ -90,7 +90,7 @@ Normally on an attack roll, DMHub considers a natural 20 on the d20 a critical h
 
 This will roll 1d20+4, but if 18, 19, or 20 are shown on the d20 it will be considered a critical hit.
 
-== Rerolling
+##Rerolling
 
 You can specify `reroll` to re-roll dice that are equal to or lower than the given number. For instance,
 
