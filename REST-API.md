@@ -111,11 +111,13 @@ Sometimes a character feature entails a choice of several possible sub-features 
         ],
         "prefab": "6a4000ec-415d-42e6-8e6a-0ff3c8147fe7",
         "source": "Fairy Race Feature"
-      },```
+      },
+```
 
 Note that this choice has an id ("guid"), and each option within it has an id ("guid"). When we encounter a choice like this in a character's feature selection, we can refer back to the character data (e.g. https://us-central1-dmtool-cad62.cloudfunctions.net/query?gameid=LittleEpicTemperamentalElf&type=character&id=8db03e11-1cf9-4cf6-bd16-72adbcf816b7&pretty=true ) and look at the `levelChoices` field:
 
-```  "levelChoices": {
+```
+"levelChoices": {
     "42202b03-c6cf-4c50-af7d-c546c79f4084": [
       "687ac8b3-7240-4038-aadd-d514e13d343c"
     ],
