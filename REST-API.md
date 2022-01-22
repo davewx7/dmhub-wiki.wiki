@@ -32,3 +32,7 @@ Note that a character's data will include a lot of references to other objects, 
 You can query information about the class by setting `type` to `class` and then using the classid you see here as the id:
 
 https://us-central1-dmtool-cad62.cloudfunctions.net/query?gameid=LittleEpicTemperamentalElf&type=class&id=a95d3b62-1ee8-46cb-bcb4-f5716cf47116&pretty=true
+
+Likewise, you can query information about the type of currency a character is holding:
+
+https://us-central1-dmtool-cad62.cloudfunctions.net/query?gameid=LittleEpicTemperamentalElf&type=currency&id=abddfb45-e61f-4bfd-aee7-a07cba596aa9&pretty=true
