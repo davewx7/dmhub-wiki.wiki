@@ -143,3 +143,10 @@ Note that this choice has an id ("guid"), and each option within it has an id ("
 
 We will see here that when confronted with the attribute choice from the race (id = `b1140855-d162-48b4-aaf8-e20b598196ba`) the player chose the choice with id = `2b8f0196-749a-4e7c-bea7-3ef9e1d9e6a3` so that is what we should use.
 
+## Images
+
+Images or icons are referenced at various places for portraits of characters, images of icons, and so forth. An image can be looked up using a url like this:
+
+https://us-central1-dmtool-cad62.cloudfunctions.net/query?gameid=LittleEpicTemperamentalElf&pretty=false&type=image&id=43ce7308-9074-4d5b-a1e7-d52812839351
+
+This will provide a url that can be used to get the actual image data (png or jpeg).
