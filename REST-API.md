@@ -37,31 +37,23 @@ Likewise, you can query information about the type of currency a character is ho
 
 https://us-central1-dmtool-cad62.cloudfunctions.net/query?gameid=LittleEpicTemperamentalElf&type=currency&id=abddfb45-e61f-4bfd-aee7-a07cba596aa9&pretty=true
 
-## Available Data Tables
+## Data Tables
 
-The DMHub API allows the following values for the 'type' field, each of which corresponds to a different type of object:
+You can find the available types of data using this query: https://us-central1-dmtool-cad62.cloudfunctions.net/query?type=objects&pretty=true
 
-* image: A jpeg or png image. (See below)
-* background: A character background
-* ongoingeffect: A status effect that can be applied to a character for a time duration. An ongoing effect often includes one or more conditions, but also includes information such as the duration of the effect and its ending condition.
-* condition: A condition that a character can be afflicted with. 
-* resource: A character's resource, such as a standard action, a spell slot, a hit die, etc. Any expendable resource a character may have.
-* charactertype: A character's basic type, by default this will be either "character" or "monster" though some games may add different types. It defines a character's basic rules.
-* class: A class a character may choose.
-* currency: Information about a type of currency available.
-* attribute: Information about an attribute available in the game, such as strength, dexterity, etc.
-* damagetype: Information about a damage type.
-* equipmentcategory: A category that items may belong to. Any item belongs in exactly one category. Categories may be subcategories of other categories.
-* feat: A feat a character may have.
-* globalrule: A feature that will apply to all characters in the game.
-* language: A language that a character may speak.
-* party: A party that players may be grouped into. Most games will have one party for the players, and may have some NPC parties for important NPC's.
-* race: A race (Dwarf, Half-Orc, Human, etc).
-* skill: A skill that a player may have (Athletics, Acrobatics, etc)
-* spell: A spell.
-* subclass: A subclass. Will be member of exactly one class.
-* subrace: A subrace. Will be member of exactly one race.
-* item: An item, such as a dagger or rope.
+You can query all available objects of a given type easily. For instance, you can get all currencies in DMHub like this:
+
+https://us-central1-dmtool-cad62.cloudfunctions.net/query?type=currency&pretty=true
+
+You don't have to specify a game id when querying objects like this, however if you do specify a game id the result set will include custom/homebrew objects in that game. For instance, to query currencies including custom currencies added in a game:
+
+https://us-central1-dmtool-cad62.cloudfunctions.net/query?gameid=LittleEpicTemperamentalElf&type=currency&pretty=true
+
+You can do a similar query for any type of object. For instance,
+
+https://us-central1-dmtool-cad62.cloudfunctions.net/query?type=class&pretty=true
+https://us-central1-dmtool-cad62.cloudfunctions.net/query?type=race&pretty=true
+https://us-central1-dmtool-cad62.cloudfunctions.net/query?type=item&pretty=true
 
 
 ## Calculating a Character's Information
