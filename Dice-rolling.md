@@ -142,3 +142,19 @@ For example, if you were rolling an attack with a `1d20+4` roll, but a modifier 
 `1d20+4 advantage disadvantage`
 
 DMHub would understand this, and apply the rules of having both advantage and disadvantage on your roll (which gives neither advantage or disadvantage).
+
+## Altering Rolls
+
+*Added in 0.0.214*
+
+Sometimes you want to modify a roll, but don't simply want to add some more dice or a modifier or a qualifier like 'advantage'. Instead, you want to actually alter the roll entirely. For instance, DMHub handles critical hits by having a global rule that applies a modifier to all damage rolls that are critical hits. The default critical hit behavior is to double the dice used in the roll. To do this, we need the modifier to actually alter the roll, so for example, a 2d6 becomes a 4d6.
+
+The way we achieve this is by using **alter**. This is best explained with some examples:
+
+`2d6 + 4 alter "(count*2) d faces + modifier"` is equivalent to `4d6 + 4`
+`1d4 + 3d8 + 5 alter "(count+1) d faces + modifier"` is equivalent to `2d4 + 4d8 + 5`
+`3d6 + 2d4 + 2 alter "(count + (1 when index = 1)) d faces + modifier"` is equivalent to `4d6 + 2d4 + 2`
+
+The text in the quotes accepts some special Goblinscript which recognizes `count` (the number of dice), `faces` (the number of faces on the dice) and `modifier` (the constant number added) as well as `index` (which set of dice within the roll we are referring to). The Goblinscript is run for each type of dice in the roll, and replaces the dice sets.
+
+By using alter, we can make powerful alterations to dice rolls that aren't possible by any other means.
