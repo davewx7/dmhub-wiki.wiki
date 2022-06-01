@@ -12,9 +12,6 @@ Generally if you only type part of a word, DMHub will guess what you mean. So if
 
 `1d20 adv` DMHub will guess you mean `1d20 advantage`
 
-## Modifying Rolls
-
-Some places in DMHub allow you to modify rolls. For instance, a Barbarian's **Rage** ability might add 2 damage to your attack damage. Anywhere you can modify a roll simply assumes you are going to add to the end of the roll.
 
 ## Keep & Drop
 
@@ -133,3 +130,15 @@ A single dice roll can provide multiple results in different categories. An exam
 ```
 
 This will do 1d8 + 4 slashing damage, as well as 1d6 fire damage.
+
+## Modifying Rolls
+
+Some places in DMHub allow you to modify rolls. For instance, a Barbarian's **Rage** ability might add 2 damage to your attack damage. Anywhere you can modify a roll simply assumes you are going to add to the end of the roll.
+
+The dice roll that ends up being used might have been modified several times, with each modifier appending to the end of the roll. To allow flexible modifications, DMHub's dice rolling syntax is designed with that in mind and allows combinations of commands, applying sensible rules.
+
+For example, if you were rolling an attack with a `1d20+4` roll, but a modifier (perhaps the effects of the **True Strike** spell) gave you advantage, and another modifier (for instance you were using a ranged weapon with an enemy next to you), gave you disadvantage, your roll might end up like this:
+
+`1d20+4 advantage disadvantage`
+
+DMHub would understand this, and apply the rules of having both advantage and disadvantage on your roll (which gives neither advantage or disadvantage).
