@@ -10,4 +10,16 @@ A Goblin Script input may be given a very simple input. For instance, a simple n
 
 ## What is a Goblin Script?
 
-A Goblin Script is a simple formula. It is designed to be natural and readable. So you might enter something like `Proficiency Bonus + Dexterity Modifier + 3` and have it recognized
+A Goblin Script is a simple formula. It is designed to be natural and readable. So you might enter something like `Proficiency Bonus + Dexterity Modifier + 3` and have it recognized, mirroring the kinds of formulas that many role playing source materials tend to use.
+
+The purpose of a Goblin Script is always to **answer a question** that DMHub has when it is trying to automate a role play. The question might be "how many creatures can this spell target?" or "how much damage does this attack do?" or "can this creature be targeted by this spell?"
+
+Note that Goblin Script cannot **do** anything. Its purpose is **only** to answer questions. DMHub may modify things as a result of Goblin Script's answer, but a Goblin Script formula is there just to answer questions and nothing else.
+
+When DMHub uses a Goblin Script, the Goblin Script will always produce an answer, also known as a _result_. Different Goblin Scripts want different types of answers. Here are the three main types of answers that different Goblin Scripts want:
+
+* A **true or false** answer. This is for cases where Goblin Script asks something like "is this creature affected by the spell?"
+* A **dice roll**. This is for things like "how much damage does this attack do?"
+* A **number**. This is for things like "how much armor class does this creature have?"
+
+Note that any time a dice roll is wanted as an answer, it is okay for the Goblin Script to just answer with a simple number. However, if a number specifically is wanted, a dice roll won't be allowed. You cannot use a dice roll to calculate a creature's Proficiency Bonus, for instance. You should click on the goblin icon next to the Goblin Script to work out what kind of answer that Goblin Script should produce.
