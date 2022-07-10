@@ -128,7 +128,8 @@ For reference, the order of operations Goblin Script uses is as follows, from th
 Note that `+` and `-` are **very low precedence** in Goblin Script, compared to most programming languages. Most languages make `or` and then `and` the lowest precedence operators, but Goblin Script's choice is very deliberate as it allows formulas like this:
 
 ```
-1d8 + 1d8 when level >= 7 + 1d8 when level >= 13 + 1d8 when level >= 17```
+1d8 + 1d8 when level >= 7 + 1d8 when level >= 13 + 1d8 when level >= 17
+```
 
 To be written naturally without parentheses.
 
