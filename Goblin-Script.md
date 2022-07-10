@@ -23,3 +23,24 @@ When DMHub uses a Goblin Script, the Goblin Script will always produce an answer
 * A **number**. This is for things like "how much armor class does this creature have?"
 
 Note that any time a dice roll is wanted as an answer, it is okay for the Goblin Script to just answer with a simple number. However, if a number specifically is wanted, a dice roll won't be allowed. You cannot use a dice roll to calculate a creature's Proficiency Bonus, for instance. You should click on the goblin icon next to the Goblin Script to work out what kind of answer that Goblin Script should produce.
+
+##Subjects and Field
+
+A Goblin Script always has a **subject**. Usually the subject is a creature. For instance, for Goblin Scripts used to calculate spells, the creature casting the spell is normally the subject of a Goblin Script. The subject of a Goblin Script is important, because you can use all of that subject's fields within that Goblin Script.
+
+For instance, for an attack damage roll you might have the Goblin Script `2d6 + Strength Modifier`. The `Strength Modifier` part of this Goblin Script is accessing that field of the creature using the attack. You can click on the goblin icon to see what the subject of any Goblin Script is along with all the fields that subject has available.
+
+Note that the way to think of fields is that when a Goblin Script is used, the field's name is simply replaced with the numeric value of that field. For instance, `2d6 + Strength Modifier` might have Strength Modifier replaced by 3, giving `2d6 + 3`.
+
+Note that Goblin Script is not case sensitive and also ignores spaces in field names. You can use `Strength Modifier` or `Strength modifier` or `strength modifier` or `StrengthModifier`. Or even `StReNGtH MoDIfIer`. Please don't, though.
+
+In addition to the fields provided by the subject of the spell, a Goblin Script may have access to *additional fields* depending on what kind of Goblin Script it is. Many Goblin Scripts involving spellcasting provide the **Upcast** field, for instance, which tells you how many levels higher than required the spell slot to cast the spell was. This would allow you to use a Goblin Script like `2d6 +  Upcast d6`. This would result in `2d6` if a 1st level spell slot was used, `3d6` if a 2nd level spell slot was used, 4d6 if a 3rd level spell slot was used, and so forth.
+
+Some additional fields may be complete objects, not simply numbers. For instance, when calculating an attack you might have access to the **Target** of the attack as well as the actual **Attack** information. As an example, the 5e spell *Toll the Dead* from *Xanathar's Guide to Everything* does 1d8 damage if a creature is not missing any hitpoints, but 1d12 damage when it is. You could use this Goblin Script:
+
+```
+1d8 when Target.Hitpoints = Target.Maximum Hitpoints else 1d12
+```
+
+Once again, by clicking on the goblin icon you can see the additional fields available for that Goblin Script as well as which fields are available within those fields.
+
