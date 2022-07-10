@@ -24,7 +24,7 @@ When DMHub uses a Goblin Script, the Goblin Script will always produce an answer
 
 Note that any time a dice roll is wanted as an answer, it is okay for the Goblin Script to just answer with a simple number. However, if a number specifically is wanted, a dice roll won't be allowed. You cannot use a dice roll to calculate a creature's Proficiency Bonus, for instance. You should click on the goblin icon next to the Goblin Script to work out what kind of answer that Goblin Script should produce.
 
-##Subjects and Field
+## Subjects and Fields
 
 A Goblin Script always has a **subject**. Usually the subject is a creature. For instance, for Goblin Scripts used to calculate spells, the creature casting the spell is normally the subject of a Goblin Script. The subject of a Goblin Script is important, because you can use all of that subject's fields within that Goblin Script.
 
