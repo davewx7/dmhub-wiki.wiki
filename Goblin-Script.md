@@ -104,6 +104,18 @@ You can use **not** to turn true to false and false to true. For instance, creat
 not Unarmored
 ```
 
+## Sets and Has
+
+Some fields are **sets** rather than being numbers or text. A set is much like a text field, but there can be multiple items in a set, not just one.
+
+For instance, creatures have the **Conditions** field which is the set of all the conditions the creature currently has on it. You can use the **has** and **has not** operators to see if something is in a set. For instance,
+
+```
+Conditions has "Poisoned"
+```
+
+to see if a creature is poisoned.
+
 ## Order of Operations and Parentheses
 
 In elementary school, we all had to puzzle over what `1+2x3` is. Is it 9 or is it 7? It's 7, because multiplication is done before addition.
@@ -116,13 +128,14 @@ Formulas like this one, to express whether a Rogue's Sneak Attack ability activa
 
 For reference, the order of operations Goblin Script uses is as follows, from the lowest precedence to the highest precedence:
 
+* `not`
 * `+ -`
 * `when else`
 * `or`
 * `and`
 * `= <> <= >= < >`
 * `* /`
-* `is is not`
+* `is has`
 * `.`
 
 Note that `+` and `-` are **very low precedence** in Goblin Script, compared to most programming languages. Most languages make `or` and then `and` the lowest precedence operators, but Goblin Script's choice is very deliberate as it allows formulas like this:
