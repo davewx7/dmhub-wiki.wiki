@@ -44,3 +44,43 @@ Some additional fields may be complete objects, not simply numbers. For instance
 
 Once again, by clicking on the goblin icon you can see the additional fields available for that Goblin Script as well as which fields are available within those fields.
 
+## Arithmetic and logic
+
+Goblin Script allows for basic arithmetic and logic.
+
+`+`, `-`, `*`, and `/` will perform basic arithmetic. Note that `*` is necessary to multiply, and `/` will **round down** when used. 
+
+`<`, `>`, `<=`, `>=`, `=`, and `<>` are all used for comparing values and producing a true or false answer. `<>` means "not equal to", you can use `!=` or `~=` instead, which some programming languages use for "not equal to".
+
+You can use **and** and **or** for basic logic. For instance, in a spell that can only target Undead or Fiends you might use this Goblin Script:
+
+```
+type = "Undead" or type = "Fiend"
+```
+
+This example also demonstrates how **text** rather than numeric fields are sometimes used in Goblin Script.
+
+As demonstrated in the Toll the Dead example above, you can use **when** to make something occur under certain conditions. For instance, to make a Divine Smite do more damage to fiends and undead you might use,
+
+```
+2d8 + 1d8 when target.type = "Undead" or target.type = "Fiend"
+```
+
+A **when** operation is in the form `value when condition` and it produces a result of *value* when *condition* is true, and *zero* otherwise. So the above Goblin Script would boil down to,
+
+```
+2d8 + 1d8
+```
+
+OR
+
+```
+2d8 + 0
+```
+
+Depending on whether or not the target is an undead or fiend. If you don't want a when to result in a zero if the condition is false, you can use **else** to specify a different value. For instance, the above Goblin Script could be re-written like this:
+
+```
+3d8 when target.type = "Undead" or target.type = "Fiend" else 2d8
+```
+
