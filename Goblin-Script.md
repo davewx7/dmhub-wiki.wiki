@@ -44,6 +44,8 @@ Some additional fields may be complete objects, not simply numbers. For instance
 
 Once again, by clicking on the goblin icon you can see the additional fields available for that Goblin Script as well as which fields are available within those fields.
 
+You can always use the **Self** field to access the subject of a Goblin Script. So, saying `Proficiency Bonus + Strength Modifier` is the same as `Self.Proficiency Bonus + Self.Strength Modifier`.
+
 ## Arithmetic and logic
 
 Goblin Script allows for basic arithmetic and logic.
@@ -84,3 +86,74 @@ Depending on whether or not the target is an undead or fiend. If you don't want 
 3d8 when target.type = "Undead" or target.type = "Fiend" else 2d8
 ```
 
+Note that yet another way to write it would be,
+
+```
+2d8 when target.type <> "Undead" and target.type <> "Fiend" else 3d8
+```
+
+Goblin Script also allows you to use **is** and **is not** to compare text. In this case you don't need the quotes around the value you are comparing to.
+
+```
+3d8 when target.type is Undead or target.type is Fiend else 2d8
+```
+
+You can use **not** to turn true to false and false to true. For instance, creatures have the Unarmored field. If you want to see if a creature is armored, you can use,
+
+```
+not Unarmored
+```
+
+## Order of Operations and Parentheses
+
+In elementary school, we all had to puzzle over what `1+2x3` is. Is it 9 or is it 7? It's 7, because multiplication is done before addition.
+
+Goblin Script has a lot more operations than the kind of arithmetic we did in elementary school, so there is an entire list of what goes before what. We try to make it *make sense* as much as possible, so don't worry about remembering the entire list or anything like that. You can use parentheses to group things, which is a great idea whenever you're not sure about the order of operations.
+
+Formulas like this one, to express whether a Rogue's Sneak Attack ability activates can combine logic and parentheses and whatnot:
+
+```(attack.finesse or attack.ranged) and (have advantage or (target.next to another enemy and not have disadvantage))```
+
+For reference, the order of operations Goblin Script uses is as follows, from the lowest precedence to the highest precedence:
+
+* `+ -`
+* `when else`
+* `or`
+* `and`
+* `= <> <= >= < >`
+* `* /`
+* `is is not`
+* `.`
+
+Note that `+` and `-` are **very low precedence** in Goblin Script, compared to most programming languages. Most languages make `or` and then `and` the lowest precedence operators, but Goblin Script's choice is very deliberate as it allows formulas like this:
+
+```
+1d8 + 1d8 when level >= 7 + 1d8 when level >= 13 + 1d8 when level >= 17```
+
+To be written naturally without parentheses.
+
+## Functions
+
+Goblin Script provides some **functions** for things that cannot be done with familiar operators:
+
+* Max and Min. These find maximum and minimums of values. For instance, it is quite common in 5e rules for e.g. a Paladin to have "A number of charges equal to their Charisma modifier, with a minimum of 1".
+
+We could express this in Goblin Script:
+
+```
+max(1, Charisma Modifier)
+```
+
+You can provide any number of values and Goblin Script will provide the maximum of all of them. For instance, if you wanted to know how fast a creature could move using its fastest movement type, you could use,
+
+```
+max(Walk Speed, Fly Speed, Swim Speed, Burrow Speed, Climb Speed)
+```
+
+* Friends. This discovers if two creatures are friends of each other. For instance, if you wanted to see if a creature casting a spell is friends of the creature it is targeting,
+
+```
+Friends(Self, Target)
+```
+
+Note the use of the **Self** field to get the subject of the Goblin Script. Note how this function requires you to provide it with **creatures** and not simply numeric values like most operations tend to.
