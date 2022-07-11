@@ -59,4 +59,42 @@ Panels without a bgimage ("background image") specified are invisible. They are 
 
 In the example, many fields are repeated for the two labels. The fontSize, color, vmargin, width, and other fields are duplicated with identical values. This makes it excessively verbose to write code and frustrating to change.
 
-Most fields that are applied to elements are considered *style fields*. 
+Most fields that are applied to elements are considered *style fields*. Styling can be placed in a parent panel with nested panels inheriting the styling. The above example could be re-written like this to remove the need to repeat the styling for each label:
+
+```
+return gui.Panel{
+	styles = {
+		selectors = {"label"},
+		textAlignment = "center",
+		bgimage = "panels/square.png",
+		width = "80%",
+		height = 100,
+		color = "white",
+		fontSize = 24,
+		vmargin = 10,
+		halign = "center",
+	},
+
+	bgimage = "panels/square.png",
+	bgcolor = "green",
+	width = "100%",
+	height = "auto",
+	flow = "vertical",
+
+	gui.Label{
+		text = "Label A",
+		bgcolor = "blue",
+	},
+
+	gui.Label{
+		text = "Label B",
+		bgcolor = "red",
+		height = 200,
+	},
+
+}
+```
+
+
+
+See [[LuaStyles]] for documentation on how to use styles.
