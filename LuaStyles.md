@@ -87,6 +87,51 @@ Note that "heading" is not a name provided by DMHub, it is just a class we made 
 
 ![image](https://user-images.githubusercontent.com/862626/178192507-6056e57a-85d5-40ad-8994-e2b7ae1aecaa.png)
 
+Note that styles don't just apply to immediate children, but to *all* nested children and sub-children within the hierarchy. When a selector has multiple classes specified, it will only apply to elements that have all of those classes.
+
+When designing a new user interface for DMHub, it's a good idea to think about the classes you will want to have for different types of elements you will have. You can style theses classes and then easily change the style to quickly get a very different look for your user interface.
+
+## Dynamically changing classes
+
+The classes that an element has are not fixed when the element is created. They may be changed by various events that occur and if they do change, the styling of the element is recalculated based on the new classes. A class that DMHub automatically applies is "hover" which is applied to an element when the mouse cursor is hovering over the element. It is very common to use this to make elements change their appearance when the mouse moves over them.
+
+```
+return gui.Panel{
+	width = "100%",
+	height = "auto",
+	flow = "vertical",
+
+	styles = {
+		{
+			selectors = {"label"},
+			width = "auto",
+			height = "auto",
+			color = "white",
+			fontSize = 16,
+			vmargin = 2,
+			halign = "left",
+		},
+		{
+			selectors = {"label", "hover"},
+			color = "yellow",
+		},
+	},
+
+	gui.Label{ text = "Item 1", },
+	gui.Label{ text = "Item 2", },
+	gui.Label{ text = "Item 3", },
+	gui.Label{ text = "Item 4", },
+	gui.Label{ text = "Item 5", },
+	gui.Label{ text = "Item 6", },
+
+}
+```
+
+When the user places the cursor over one of these labels, its color turns to yellow:
+
+![image](https://user-images.githubusercontent.com/862626/178193753-5ea1ae8f-0096-4e67-a840-1bb1d83523a3.png)
+
+
 
 ## Colors
 
