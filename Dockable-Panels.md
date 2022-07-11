@@ -4,7 +4,7 @@ DMHub's main game screen consists of two **docks** on the left and right side of
 
 A Dockable Panel is a panel which can be added to the docks and remain permanently on screen during gameplay. Mods can easily add new dockable panels that users can add to their in-game UI.
 
-== Creating a Dockable Panel
+## Creating a Dockable Panel
 
 A dockable panel can be registered with DMHub by using the DockablePanel.Register function. A "Hello world" dockable panel looks like this:
 
