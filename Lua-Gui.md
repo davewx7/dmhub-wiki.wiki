@@ -4,7 +4,7 @@ DMHub's Guis are made up of **User Interface Elements** often just called **Elem
 
 *Note: Examples on this page will include only the code for creating user interface elements. For the surrounding code to register a user interface, see the [[Dockable Panels]] page to be able to use the examples for yourself.*
 
-== Starting Example
+## Starting Example
 
 ```
 return gui.Panel{
@@ -54,3 +54,9 @@ Both gui.Panel and gui.Label are examples of Elements. Panel is the most generic
 Panels without a bgimage ("background image") specified are invisible. They are still very often used to group other elements. A label without a bgimage is a text display with no background. We could easily re-write the above ode and remove the bgimage (and bgcolor) attributes to get this:
 
 ![image](https://user-images.githubusercontent.com/862626/178188310-c33f4e49-d6dc-47b3-853e-40d4cea1aa1d.png)
+
+## Styles
+
+In the example, many fields are repeated for the two labels. The fontSize, color, vmargin, width, and other fields are duplicated with identical values. This makes it excessively verbose to write code and frustrating to change.
+
+Most fields that are applied to elements are considered *style fields*. 
