@@ -36,4 +36,4 @@ The DockablePanel.Register function accepts a number of additional optional para
 
 Note that while a dockable panel may have a varying height, it will always have the same width. DMHub has a fixed width for dockable panels to make it easier to design attractive interfaces with a fixed width in mind.
 
-The main effort in writing a dockable panel is in writing the `content()` function, which must return a DMHub user interface element (that itself may contain more sub-elements). 
+The main effort in writing a dockable panel is in writing the `content()` function, which must return a DMHub user interface element (that itself may contain more sub-elements). See [[Lua Gui]] for documentation on how to create user interface elements.
