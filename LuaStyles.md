@@ -1,4 +1,92 @@
-Any Panel created in Lua has styles applied to it to influence its appearance.
+Any UI Element created in Lua has *styles* applied to it to influence its appearance and layout. Styles may be applied directly on the element:
+
+```
+gui.Label{
+    text = "Hello",
+    bgimage = "panels/square.png",
+    bgcolor = "red",
+    color = "white",
+    halign = "center",
+    valign = "center",
+    width = 200,
+    height = 80,
+}
+```
+
+Other than `text`, every field set on this label is a style field. Repeating all of these fields for every label is tedious, and often the remain the same. Having just two or three labels which use this same styling would be very tedious. An element may contain a `styles` field which specifies a list of styles that are considered for every element nested within it. For example,
+
+```
+gui.Panel{
+    flow = "vertical",
+    styles = {
+        {
+            selectors = {"label"},
+            bgimage = "panels/square.png",
+            bgcolor = "red",
+            color = "white",
+            halign = "center",
+            valign = "center",
+            width = 200,
+            height = 80,
+        },
+    },
+    gui.Label{
+        text = "Hello",
+    },
+    gui.Label{
+        text = "Goodbye",
+    },
+}
+```
+
+Note the important **selectors** field within the style. It specifies that we only apply this styling to elements with the "label" class. Labels automatically have the "label" class, but you can devise your own classes whenever you want to. For instance, if we wanted to have a list of labels, and some of those labels are considered headings, which are larger, we could do this:
+
+```return gui.Panel{
+	width = "100%",
+	height = "auto",
+	flow = "vertical",
+
+	styles = {
+		{
+			selectors = {"label"},
+			width = "auto",
+			height = "auto",
+			color = "white",
+			fontSize = 16,
+			vmargin = 2,
+			halign = "left",
+		},
+		{
+			selectors = {"label", "heading"},
+			fontSize = 20,
+			bold = true,
+		},
+	},
+
+	gui.Label{
+		classes = {"heading"},
+		text = "Heading A",
+	},
+
+	gui.Label{ text = "Item 1", },
+	gui.Label{ text = "Item 2", },
+
+	gui.Label{
+		classes = {"heading"},
+		text = "Heading B",
+	},
+
+	gui.Label{ text = "Item 1", },
+	gui.Label{ text = "Item 2", },
+	gui.Label{ text = "Item 3", },
+
+}
+```
+
+Note that "heading" is not a name provided by DMHub, it is just a class we made up for this example. Using this code displays this:
+
+![image](https://user-images.githubusercontent.com/862626/178192507-6056e57a-85d5-40ad-8994-e2b7ae1aecaa.png)
+
 
 ## Colors
 
