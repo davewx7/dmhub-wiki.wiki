@@ -1,7 +1,56 @@
 The Lua Gui system is DMHub's system for developing user interface elements. The entire user interface of DMHub is built using this system.
 
-DMHub's Guis are made up of **User Interface Elements** often just called **Elements**. Elements are organized in a hierarchy, nesting inside each other. When you want to add a user interface component to DMHub, such as [[Dockable Panels]] you will have to write a function that returns a User Interface Element, usually this parent element will have many other Elements nested inside it.
+DMHub's Guis are made up of **User Interface Elements** often just called **Elements**. Elements are organized in a hierarchy, nesting inside each other. When you want to add a user interface component to DMHub, such as [[Dockable Panels]] you will have to write a function that returns a User Interface Element, usually this parent element will have many other Elements nested inside it. Elements always occupy a rectangular area, though may be styled to appear non-rectangular to users.
 
 *Note: Examples on this page will include only the code for creating user interface elements. For the surrounding code to register a user interface, see the [[Dockable Panels]] page to be able to use the examples for yourself.*
 
+== Starting Example
 
+```
+return gui.Panel{
+	bgimage = "panels/square.png",
+	bgcolor = "green",
+	width = "100%",
+	height = "auto",
+	flow = "vertical",
+
+	gui.Label{
+		text = "Label A",
+		textAlignment = "center",
+		bgimage = "panels/square.png",
+		bgcolor = "blue",
+		width = "80%",
+		height = 100,
+		halign = "center",
+		color = "white",
+		fontSize = 24,
+		vmargin = 10,
+	},
+
+	gui.Label{
+		text = "Label B",
+		textAlignment = "center",
+		bgimage = "panels/square.png",
+		bgcolor = "red",
+		width = "80%",
+		height = 200,
+		halign = "center",
+		color = "white",
+		fontSize = 24,
+		vmargin = 10,
+	},
+
+}
+```
+
+This produces a panel like this:
+
+![](https://cdn.discordapp.com/attachments/735956151547592804/995905270997864508/unknown.png)
+
+Note that "panels/square.png" is a standard image available within DMHub. It is simply a flat white square. It's often a good idea to use panels with this simple square image and bright colors during development to clearly show which panel is which and understand why things are being laid out the way they are.
+
+Both gui.Panel and gui.Label are examples of Elements. Panel is the most generic kind of element available, often used as a container for other elements. All other types of elements are sub-types of Panel and contain all of the properties that Panels do. A Label is simply a Panel with text displayed on it.
+
+Panels without a bgimage ("background image") specified are invisible. They are still very often used to group other elements. A label without a bgimage is a text display with no background. We could easily re-write the above ode and remove the bgimage (and bgcolor) attributes to get this:
+
+![image](https://user-images.githubusercontent.com/862626/178188310-c33f4e49-d6dc-47b3-853e-40d4cea1aa1d.png)
