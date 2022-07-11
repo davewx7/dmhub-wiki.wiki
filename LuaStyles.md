@@ -131,7 +131,42 @@ When the user places the cursor over one of these labels, its color turns to yel
 
 ![image](https://user-images.githubusercontent.com/862626/178193753-5ea1ae8f-0096-4e67-a840-1bb1d83523a3.png)
 
+You can add or remove a class to an element yourself. For instance, we might decide that certain elements can be "selected" by clicking on them. Here we have an example where whenever the label is clicked it toggles whether it is selected on or off, and it is displayed in a different color if it is selected:
 
+```return gui.Panel{
+	width = "100%",
+	height = "auto",
+	flow = "vertical",
+
+	styles = {
+		{
+			selectors = {"label"},
+			width = "auto",
+			height = "auto",
+			color = "white",
+			fontSize = 16,
+			vmargin = 2,
+			halign = "left",
+		},
+		{
+			selectors = {"label", "hover"},
+			color = "yellow",
+		},
+		{
+			selectors = {"label", "selected"},
+			color = "red",
+		},
+	},
+
+	gui.Label{
+		text = "Click Me",
+		click = function(element)
+			element.SetClass("selected", not element.HasClass("selected"))
+		end,
+	},
+
+}
+```
 
 ## Colors
 
