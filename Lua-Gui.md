@@ -98,3 +98,26 @@ return gui.Panel{
 
 
 See [[LuaStyles]] for documentation on how to use styles.
+
+*For the remainder of this page, some examples may not include styling information and just concentrate on logic*.
+
+## Events
+
+DMHub's user interface system is **event driven**. This means that you create a user interface and specify that code runs when certain **events** occur. An event may be something like a panel being clicked, an input being typed in, or a character's stats being modified. You can also generate your own events from code.
+
+We could create a label and have it change every time the label is clicked:
+
+```	gui.Label{
+		text = "Click Me",
+		click = function(element)
+			element.data.clicks = element.data.clicks + 1
+			element.text = string.format("You have clicked %d times.", element.data.clicks)
+		end,
+		data = {
+			clicks = 0,
+		}
+	},
+```
+
+This example uses the **click** event to detect when the label is clicked. It also demonstrates how you can put permanent data inside the **data** section of an element. The data section allows you to store any data that you associate with the element.
+
