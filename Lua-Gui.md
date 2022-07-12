@@ -121,3 +121,39 @@ We could create a label and have it change every time the label is clicked:
 
 This example uses the **click** event to detect when the label is clicked. It also demonstrates how you can put permanent data inside the **data** section of an element. The data section allows you to store any data that you associate with the element.
 
+## Generating your own events
+
+You can use the **FireEvent** and **FireEventTree** functions to fire an event yourself.
+
+```
+local promptLabel = gui.Label{
+	text = "Choose an attribute.",
+	choose = function(element, attributeName)
+		element.text = string.format("You chose %s.", attributeName)
+	end,
+}
+
+return gui.Panel{
+	promptLabel,
+	gui.Label{
+		text = "Choose Strength",
+		click = function(element)
+			promptLabel.FireEvent("choose", "Strength")
+		end,
+	},
+	gui.Label{
+		text = "Choose Dexterity",
+		click = function(element)
+			promptLabel.FireEvent("choose", "Dexterity")
+		end,
+	},
+	gui.Label{
+		text = "Choose Wisdom",
+		click = function(element)
+			promptLabel.FireEvent("choose", "Wisdom")
+		end,
+	},
+}
+```
+
+Note how when firing the event you provide the name of the event to fire and any parameters you want. When handling an event, the element is always provided as the first parameter, and then the rest of the parameters that were sent when firing the event.
