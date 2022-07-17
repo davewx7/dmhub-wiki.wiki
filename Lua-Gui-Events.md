@@ -22,7 +22,6 @@ These are events available to gui.Panel elements which opt-in to them.
 
 * escape(element): (`captureEscape=true`) Fired when the escape button is pressed. Only one active panel will receive this event, according to the `escapePriority` parameter, or the most recent element to be created if all elements which capture escape have equal escapePriority.
 * refreshAssets(element): (`monitorAssets=true`) Fired whenever the game's asset data changes. This includes any change to compendium data such as classes, races, items, spells, etc.
-* 
 * dropfiles(element, paths): (`dragAndDropExtensions=list of strings`) Fired when files are dragged from the user's file system and dropped onto this panel. Only fired for file extensions which appear in the `dragAndDropExtensions` property. 
 
 ## Input Events
