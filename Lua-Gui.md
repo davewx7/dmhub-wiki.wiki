@@ -121,6 +121,8 @@ We could create a label and have it change every time the label is clicked:
 
 This example uses the **click** event to detect when the label is clicked. It also demonstrates how you can put permanent data inside the **data** section of an element. The data section allows you to store any data that you associate with the element.
 
+See [[Lua Gui Events]] for a reference on built-in events.
+
 ## Generating your own events
 
 You can use the **FireEvent** and **FireEventTree** functions to fire an event yourself.
