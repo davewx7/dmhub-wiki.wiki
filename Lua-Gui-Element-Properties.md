@@ -2,9 +2,9 @@
 
 ## Properties
 
-`id` (string): The unique ID of the element. Only set this to an ID that is unique. An ID will be auto-generated otherwise.
-`idprefix` (string, write-only): A prefix that is put in front of the element's ID when generating it.
-`bgimage` (string|nil): The background image used for this panel. If this is nil, the panel won't have a visible background. Can be set to "panels/square.png" to make a simple square.
+* `id` (string): The unique ID of the element. Only set this to an ID that is unique. An ID will be auto-generated otherwise.
+* `idprefix` (string, write-only): A prefix that is put in front of the element's ID when generating it.
+* `bgimage` (string|nil): The background image used for this panel. If this is nil, the panel won't have a visible background. Can be set to "panels/square.png" to make a simple square.
 `bgimageStreamed` (string, write-only): Setting this sets the bgimage but makes the image get loaded in a stream in the background. This avoids DMHub hitching until the image is loaded, and means the panel will render with no image until the image is loaded. This is useful for loading a palette full of different images without causing a pause for the user while the images load.
 `bgimageInit` (boolean, read-only): This returns true if the bgimage is loaded and currently rendering.
 `bgimageWidth` (number, read-only): The width (in pixels) of the bgimage for this panel.
