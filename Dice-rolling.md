@@ -105,6 +105,34 @@ Rolls 3d6 and rerolls any dice if 1 or 2 are shown.
 
 Using reroll only rerolls dice once.
 
+## Minroll
+
+Sometimes a dice roll has a minimum value for the roll. For instance, the Rogue's **Reliable Talent** feature turns any d20 roll on a skill check of 9 or less into a 10. You can achieve this with minroll.
+
+```
+1d20 minroll 10
+```
+
+Note that the modification is to the raw dice numbers, so
+
+```
+1d20 + 4 minroll 10
+```
+
+Will make the d20 have a minimum of 10, meaning the total roll will have a minimum of 14. Think of minroll working very similar to reroll, but instead of rerolling we have a floor minimum for the roll.
+
+## D20's are special
+
+D20's are treated a little specially by some modifiers in DMHub. For instance, modifiers like reroll and minroll look for a d20 roll in your roll and if there is one they automatically think that is the die they apply to.
+
+This keeps things working as they should. For instance, if you have a Halfling (with Halfling Luck allowing them to reroll 1's) who is also Blessed (allowing them to roll an additional 1d4) you might end up with a roll like this:
+
+```
+1d20 + 1d4 reroll 1
+```
+
+Doing things the way we do makes sure it's the d20 that gets the reroll, a roll of 1 on the d4 will stick.
+
 ## Extra Dice
 
 The extradice keyword adds extra dice to the dice with the most faces in the roll. This is useful for abilities that let you roll an extra die of any type used in a damage roll.
