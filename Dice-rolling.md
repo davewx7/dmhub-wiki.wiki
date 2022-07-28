@@ -133,6 +133,11 @@ This keeps things working as they should. For instance, if you have a Halfling (
 
 Doing things the way we do makes sure it's the d20 that gets the reroll, a roll of 1 on the d4 will stick.
 
+## Autosuccess and autofailure
+*Added in 0.0.237*
+
+Many types of rolls have clear "success" and "failure" outcomes. Sometimes an ability might cause you to automatically succeed or fail at a roll. Adding the keywords `autosuccess` or `autofailure` cause these types of rolls to automatically succeed or fail. The dice will not roll and the appropriate result will be shown instead.
+
 ## Extra Dice
 
 The extradice keyword adds extra dice to the dice with the most faces in the roll. This is useful for abilities that let you roll an extra die of any type used in a damage roll.
