@@ -154,7 +154,7 @@ Is equivalent to,
 3d8 + 1d4
 ```
 
-## Categories
+## Categories (Damage Types)
 
 A single dice roll can provide multiple results in different categories. An example of this is if you had a magical long sword that did an extra 1d6 fire damage whenever it hit. Rather than having two damage rolls you can use one roll like this:
 
@@ -163,6 +163,24 @@ A single dice roll can provide multiple results in different categories. An exam
 ```
 
 This will do 1d8 + 4 slashing damage, as well as 1d6 fire damage.
+
+## Changing Damage Types
+
+*Added in 0.0.241*
+
+A damage type can be modified using this syntax:
+
+```
+1d8 + 4 [slashing] [slashing->piercing]
+```
+
+Will change the slashing damage into piercing damage, so it is equivalent to,
+
+```
+1d8 + 4 [piercing]
+```
+
+The type change can appear anywhere in the roll. This is useful for allowing effects to add to a roll and change the damage types.
 
 ## Modifying Rolls
 
