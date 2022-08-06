@@ -231,7 +231,7 @@ gui.Panel{
         },
         {
             selectors = "hover",
-            bgcolpr = "green",
+            bgcolor = "green",
         },
     }
 }
@@ -274,7 +274,7 @@ gui.Panel{
         {
             selectors = "hover",
             transitionTime = 5, --takes 5 seconds.
-            bgcolpr = "red",
+            bgcolor = "red",
         },
     }
 }
