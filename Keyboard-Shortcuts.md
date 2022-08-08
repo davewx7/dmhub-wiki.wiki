@@ -1,0 +1,27 @@
+## Keyboard shortcuts for players & GM's
+
+* **F5** Refresh the game. This is very useful if you think there is an error and want to reload the game.
+* **tab** Move to the next token you can control. For the GM this cycles through non-player characters (and monsters) on the current map. For players this cycles through all characters they control on all maps.
+* **c** Open the character sheet of the currently selected character.
+* **e** Open the emote controls for the currently selected character.
+* **m** Open the spells (**m**agic) sheet of the currently selected character.
+* **i** Open the inventory screen of the currently selected character.
+* **f** flip the selected character.
+* **arrow keys** move the selected character one tile in that direction.
+* **home** center on the selected character. For the GM it centers on the map if they don't have a character selected.
+* **ctrl+z** Undo the last command.
+* **ctrl+y** Redo the last command.
+* **ctrl+m** Open the measuring tool.
+
+## Keyboard shortcuts for GM's
+
+* **space** Freeze the game. This makes it so players cannot move around the map, and is useful if you want them to pause and listen to you. :)
+* **ctrl+r** Request players to make rolls.
+
+## Keyboard shortcuts for editing
+
+* **[** / **]** Increase/Decrease the size of the current brush. (Used when drawing terrain or buildings with a brush)
+* **r** When using the object panel, this randomizes the object you are currently placing. It randomizes the rotation, slightly randomizes the scale (size), and if you have multiple objects selected in the palette, randomizes the active one which will be placed. E.g. select six different rocks from the palette, and press 'r' after placing one, is very useful for placing a bunch of random rocks.
+* **ctrl+[** / **ctrl+]** Move the selected object to the top/bottom compared to other objects.
+* **alt+mousewheel** Move between selected objects in the object panel.
+* **shift+mousewheel** / **ctrl+mousewheel** rotate / scale the selected object.
