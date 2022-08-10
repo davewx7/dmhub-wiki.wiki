@@ -12,6 +12,7 @@
 * **ctrl+z** Undo the last command.
 * **ctrl+y** Redo the last command.
 * **ctrl+m** Open the measuring tool.
+* **ctrl+f** Find items in the action bar at the bottom of the screen.
 
 ## Keyboard shortcuts for GM's
 
