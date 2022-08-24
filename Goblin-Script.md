@@ -172,8 +172,10 @@ Friends(Self, Target)
 
 Note the use of the **Self** field to get the subject of the Goblin Script. Note how this function requires you to provide it with **creatures** and not simply numeric values like most operations tend to.
 
-* Cover. This discovers if one creature is considered to have cover from the perspective of another creature.
+* LineOfSight. This discovers if one creature is considered to have line of sight to another creature. This is also intended to convey the concept of "cover".
 
 ```
-Friends(Target, Self)
+LineOfSight(Self, Target)
 ```
+
+The result of this function is 0, 0.5, 0.75, or 1 depending on if there is no cover, half cover, three quarters cover, or full cover.
