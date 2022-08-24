@@ -171,3 +171,9 @@ Friends(Self, Target)
 ```
 
 Note the use of the **Self** field to get the subject of the Goblin Script. Note how this function requires you to provide it with **creatures** and not simply numeric values like most operations tend to.
+
+* Cover. This discovers if one creature is considered to have cover from the perspective of another creature.
+
+```
+Friends(Target, Self)
+```
