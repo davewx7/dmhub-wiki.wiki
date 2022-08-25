@@ -178,4 +178,4 @@ Note the use of the **Self** field to get the subject of the Goblin Script. Note
 LineOfSight(Self, Target)
 ```
 
-The result of this function is 0, 0.5, 0.75, or 1 depending on if there is no cover, half cover, three quarters cover, or full cover.
+The result of this function is 1, 0.5, 0.25, or 0 depending on if there is no cover, half cover, three quarters cover, or full cover.
