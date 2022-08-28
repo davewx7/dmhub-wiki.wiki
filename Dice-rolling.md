@@ -202,9 +202,10 @@ Sometimes you want to modify a roll, but don't simply want to add some more dice
 
 The way we achieve this is by using **alter**. This is best explained with some examples:
 
-`2d6 + 4 alter "(count*2) d faces + modifier"` is equivalent to `4d6 + 4`
-`1d4 + 3d8 + 5 alter "(count+1) d faces + modifier"` is equivalent to `2d4 + 4d8 + 5`
-`3d6 + 2d4 + 2 alter "(count + (1 when index = 1)) d faces + modifier"` is equivalent to `4d6 + 2d4 + 2`
+ * `2d6 + 4 alter "(count*2) d faces + modifier"` is equivalent to `4d6 + 4`
+ * `1d4 + 3d8 + 5 alter "(count+1) d faces + modifier"` is equivalent to `2d4 + 4d8 + 5`
+ * `3d6 + 2d4 + 2 alter "(count + (1 when index = 1)) d faces + modifier"` is equivalent to `4d6 + 2d4 + 2`
+ * `1d8 + 2 alter "count d 4 + modifier"` is equivalent to `1d4 + 2`
 
 The text in the quotes accepts some special Goblinscript which recognizes `count` (the number of dice), `faces` (the number of faces on the dice) and `modifier` (the constant number added) as well as `index` (which set of dice within the roll we are referring to). The Goblinscript is run for each type of dice in the roll, and replaces the dice sets.
 
