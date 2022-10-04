@@ -73,6 +73,16 @@ Note that the d4 part of the roll is not modified by the advantage.
 
 Having both advantage and disadvantage cancel each other out. Having multiple instances of advantage or disadvantage do not stack.
 
+## Advdice
+
+Normally having advantage means that you roll 2 dice and choose the highest. You can use advdice to change the number of dice rolled.
+
+```
+1d20 advantage advdice 3
+```
+
+This will rolls 3 dice and choose the highest. Using advdice when you don't have advantage has no effect, so if a creature rolls 3 dice whenever they roll advantage you can just put advdice 3 on all their rolls.
+
 ## Exploding
 
 You can add the `exploding` modifier to a dice roll to make it so whenever a die lands on its top-most face, an additional die of that type is rolled and added to the result.
