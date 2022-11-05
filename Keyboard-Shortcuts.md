@@ -1,5 +1,12 @@
+## Basic Navigation
+
+* **w, a, s, d** Moves the camera around the screen. (can also middle-click with the mouse and drag)
+* **+, -** Zooms the camera in and out (can also use the mousewheel)
+* **arrow keys** move the selected character one tile in that direction. (Can also drag the character)
+
 ## Keyboard shortcuts for players & GM's
 
+* **<, >** Change the selected character's appearance. This only works if you are using a character with multiple appearance variations set up in their character sheet.
 * **F5** Refresh the game. This is very useful if you think there is an error and want to reload the game.
 * **tab** Move to the next token you can control. For the GM this cycles through non-player characters (and monsters) on the current map. For players this cycles through all characters they control on all maps.
 * **c** Open the character sheet of the currently selected character.
@@ -7,7 +14,6 @@
 * **m** Open the spells (**m**agic) sheet of the currently selected character.
 * **i** Open the inventory screen of the currently selected character.
 * **f** flip the selected character.
-* **arrow keys** move the selected character one tile in that direction.
 * **home** center on the selected character. For the GM it centers on the map if they don't have a character selected.
 * **ctrl+z** Undo the last command.
 * **ctrl+y** Redo the last command.
