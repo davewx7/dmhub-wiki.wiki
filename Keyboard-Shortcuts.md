@@ -6,6 +6,10 @@
 
 ## Keyboard shortcuts for players & GM's
 
+* **1** Make the selected character unsheath the weapons/items in loadout slot 1.
+* **2** Make the selected character unsheath the weapons/items in loadout slot 2.
+* **3** Make the selected character unsheath the weapons/items in loadout slot 3.
+* **0** Make the selected character sheath held weapons/items.
 * **<, >** Change the selected character's appearance. This only works if you are using a character with multiple appearance variations set up in their character sheet.
 * **F5** Refresh the game. This is very useful if you think there is an error and want to reload the game.
 * **tab** Move to the next token you can control. For the GM this cycles through non-player characters (and monsters) on the current map. For players this cycles through all characters they control on all maps.
