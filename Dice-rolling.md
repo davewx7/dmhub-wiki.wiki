@@ -97,6 +97,16 @@ Normally on an attack roll, DMHub considers a natural 20 on the d20 a critical h
 
 This will roll 1d20+4, but if 18, 19, or 20 are shown on the d20 it will be considered a critical hit.
 
+Note that if a critical hit is rolled it is automatically considered a hit, even if the roll is beneath the target's armor class.
+
+The keyword `autocrit` (added in 0.0.318) makes any hit a critical hit, but does not change a miss into a hit.
+
+```
+1d20 + 4 autocrit
+```
+
+This roll will be a critical hit if it is above the target's armor class, and a miss otherwise.
+
 ## Rerolling
 
 You can specify `reroll` to re-roll dice that are equal to or lower than the given number. For instance,
