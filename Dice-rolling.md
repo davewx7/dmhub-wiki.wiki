@@ -160,12 +160,12 @@ Many types of rolls have clear "success" and "failure" outcomes. Sometimes an ab
 
 ## Extra Dice
 
-The extradice keyword adds extra dice to the dice with the most faces in the roll. This is useful for abilities that let you roll an extra die of any type used in a damage roll.
+The extradie keyword (also "extradice" works) adds an extra die to the dice with the most faces in the roll. This is useful for abilities that let you roll an extra die of any type used in a damage roll.
 
 For instance,
 
 ```
-2d8 + 1d4 extradice 1
+2d8 + 1d4 extradie
 ```
 
 Is equivalent to,
