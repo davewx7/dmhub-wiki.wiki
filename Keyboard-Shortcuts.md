@@ -31,6 +31,7 @@
 
 ## Keyboard shortcuts for editing
 
+* **alt** Toggles erasing while held down when drawing buildings or terrain.
 * **[** / **]** Increase/Decrease the size of the current brush. (Used when drawing terrain or buildings with a brush)
 * **r** When using the object panel, this randomizes the object you are currently placing. It randomizes the rotation, slightly randomizes the scale (size), and if you have multiple objects selected in the palette, randomizes the active one which will be placed. E.g. select six different rocks from the palette, and press 'r' after placing one, is very useful for placing a bunch of random rocks.
 * **ctrl+[** / **ctrl+]** Move the selected object to the top/bottom compared to other objects.
