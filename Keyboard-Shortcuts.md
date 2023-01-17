@@ -41,3 +41,4 @@
 * **ctrl+[** / **ctrl+]** Move the selected object to the top/bottom compared to other objects.
 * **alt+mousewheel** Move between selected objects in the object panel.
 * **shift+mousewheel** / **ctrl+mousewheel** rotate / scale the selected object.
+* **F6** This stops animated objects from moving at their origin while held. This allows you to select objects easily even if they are animated.
