@@ -327,7 +327,15 @@ If true, text that exceeds the horizontal area of the panel will wrap to the nex
 
 ### bold / underline / italics (bool)
 
-These bool  values apply these attributes to any text.
+These bool values apply these attributes to any text.
+
+### uppercase (bool)
+
+If true, text will be displayed entirely using uppercase characters.
+
+### characterLimit (number)
+
+Limits the number of characters that will be rendered for this element. When creating editable labels, it is **strongly advised** to include a character limit of some kind.
 
 ## Layout
 
