@@ -96,3 +96,6 @@
 * `PulseClassTree` (string classid): Sets and then removes a given class on this element and all nested child elements.
 * `FloatTooltipNearTile` (Location tileloc, string tooltip): Makes a textual tooltip with default tooltip styling appear near the given tile location. The tooltip will be removed when the user moves the mouse away or another tooltip is created.
 
+#gui.Input
+
+* `multiline` (boolean): When true, text will wrap to the next line upon exceeding the horizontal area of the editable portion of the element.
