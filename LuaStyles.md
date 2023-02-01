@@ -325,9 +325,6 @@ Truncate
 
 If true, text that exceeds the horizontal area of the panel will wrap to the next line. If false, text won't wrap and the textOverflow handling will be used instead.
 
-### multiline (bool)
-If true, text in `gui.Input` elements will wrap to the next line upon exceeding the horizontal area of the editable portion of the panel.  
-
 ### bold / underline / italics (bool)
 
 These bool values apply these attributes to any text.
